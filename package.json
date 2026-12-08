@@ -13,14 +13,14 @@
   "dependencies": {
     "@dotenvx/dotenvx": "^2.38.2",
     "bcryptjs": "^3.0.3",
-    "body-parser": "^2.3.0",
+    "body-parser": "^2.4.0",
     "cors": "^2.8.6",
     "express": "^5.3.0",
-    "express-handlebars": "^9.0.2",
+    "express-handlebars": "^10.0.1",
 	"handlebars": "^4.7.10",
-	"brace-expansion": ">=5.0.12",
+	"brace-expansion": ">=5.1.4",
     "jsonwebtoken": "^9.0.3",
-    "mariadb": "^3.5.4",
+    "mariadb": "^3.5.5",
     "swagger-autogen": "^2.23.7",
     "swagger-ui-express": "^5.0.1",
     "pino": "^10.4.0",
@@ -29,6 +29,6 @@
   },
   "devDependencies": {
     "pino-pretty": "^13.2.0",
-	"brace-expansion": ">=5.0.12"
+	"brace-expansion": ">=5.1.4"
   }
 }
